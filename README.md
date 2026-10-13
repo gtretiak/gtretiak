@@ -237,7 +237,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 ![Russian](https://img.shields.io/badge/Русский-D30027?style=for-the-badge&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
 ![Portuguese](https://img.shields.io/badge/Português-046A38?style=for-the-badge&logoColor=white)
 ### How to reach me out 📫 📲 
-[![Curriculum Vitae](https://img.shields.io/badge/Curriculum-4285F4?style=for-the-badge&amp;logo=read-the-docs&amp;logoColor=white)](https://drive.google.com/file/d/1fQfjpWaGrkWGUaS8oGzCrezVJ7D8vJKe/view?usp=sharing)&nbsp;&nbsp;&nbsp;&nbsp;
+[![Curriculum Vitae](https://img.shields.io/badge/Curriculum-4285F4?style=for-the-badge&amp;logo=read-the-docs&amp;logoColor=white)](https://drive.google.com/file/d/1Re7B_j0OrMulUg7Z95ToWg6OUY2IkFOa/view?usp=sharing)&nbsp;&nbsp;&nbsp;&nbsp;
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/georgii-tretiakov)&nbsp;&nbsp;&nbsp;&nbsp;
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send/?phone=351921754132)&nbsp;&nbsp;&nbsp;&nbsp;
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/jan_buran_?igshid=ZDc4ODBmNjlmNQ==)&nbsp;&nbsp;&nbsp;&nbsp;
