@@ -166,13 +166,15 @@ I do care about things that have a practical purpose and a positive impact, and 
 <details>
   <summary>.py-based</summary>
 
-- [Py_contest](https://github.com/gtretiak/Py_contest): Set of programs solving various real-world problems
+- [Py_contest](https://github.com/gtretiak/Py_contest): tool predicting the correctness of future answers based on already given ones.
+
 </details>
 
 <details>
   <summary>.java-based</summary>
 
-- [Java_Caesar_Cipher_+_Expression_Evaluator](https://github.com/gtretiak/Java_Caesar_Cipher_-_Arithmetic_Expression_Evaluator): A console app for text encryption/decryption & mathematical expression evaluation.
+- [Java_Caesar_Cipher](https://github.com/gtretiak/Java_Caesar_Cipher_-_Arithmetic_Expression_Evaluator): A console app for text encryption/decryption.
+- [Java_Expression_Evaluator](https://github.com/gtretiak/Java_Caesar_Cipher_-_Arithmetic_Expression_Evaluator): A console app for mathematical expression evaluation.
 </details>
 
 <details>
