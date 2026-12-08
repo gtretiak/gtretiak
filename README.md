@@ -159,6 +159,12 @@ I do care about things that have a practical purpose and a positive impact, and 
 <details>
   <summary>.tsx-based</summary>
 
+- [Docker_Inception](https://github.com/gtretiak/Docker_Inception.git): Dockerized WordPress infrastructure (NGINX + PHP-FPM + MariaDB).
+</details>
+
+<details>
+  <summary>.tsx-based</summary>
+
 - [React_Task_board](https://github.com/gtretiak/React_taskBoard): React/TypeScript task board SPA with authentication and task CRUD, built during the DSR JS Bootcamp.
 </details>
 
