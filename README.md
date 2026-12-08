@@ -4,6 +4,7 @@ I tend to ask "how" and "why" until I understand something deeply instead of jus
 I do care about things that have a practical purpose and a positive impact, and I’d like to build something meaningful.
 ### 🐚 Environment:
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)&nbsp;&nbsp;&nbsp;&nbsp; 
+![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
 ![Bash](https://img.shields.io/badge/Bash-121011?logo=gnu-bash&logoColor=white&style=for-the-badge)&nbsp;&nbsp;&nbsp;&nbsp;
 ![Zsh](https://img.shields.io/badge/Zsh-1A2C34?style=for-the-badge&logo=gnu-bash&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
 ![Oracle VM VirtualBox](https://img.shields.io/badge/Oracle%20VM%20VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
@@ -14,7 +15,12 @@ I do care about things that have a practical purpose and a positive impact, and 
 ![Bash Scripting](https://img.shields.io/badge/Bash%20Scripting-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
 ![Makefile](https://img.shields.io/badge/Makefile-003366?style=for-the-badge&logo=cmake&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
 ![GDB](https://img.shields.io/badge/GDB-FF6F00?style=for-the-badge&logo=gnu&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
-![Valgrind](https://img.shields.io/badge/Valgrind-0077CC?style=for-the-badge&logo=valgrind&logoColor=white)
+![Valgrind](https://img.shields.io/badge/Valgrind-0077CC?style=for-the-badge&logo=valgrind&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
+![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
+![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ### 🔮 AI usage (system design, edge-case brainstorming, boilerplate generation, unit test scaffolding, with manual code review and refactoring):
 ![GitHub Copilot](https://shields.io)
 ![Claude](https://shields.io)
