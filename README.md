@@ -22,8 +22,8 @@ I do care about things that have a practical purpose and a positive impact, and 
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ### 🔮 AI usage (system design, edge-case brainstorming, boilerplate generation, unit test scaffolding, with manual code review and refactoring):
-![GitHub Copilot](https://shields.io)
-![Claude](https://shields.io)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
+![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
 
 ### 🗣️💻 Languages:
 #### Main Stack:
