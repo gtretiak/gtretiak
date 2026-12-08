@@ -157,7 +157,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 ### 📂 My repositories *+ practical use cases for real-world business needs* (click on each to expand) 👇
 
 <details>
-  <summary>.tsx-based</summary>
+  <summary>docker-compose.yml-based</summary>
 
 - [Docker_Inception](https://github.com/gtretiak/Docker_Inception.git): Dockerized WordPress infrastructure (NGINX + PHP-FPM + MariaDB).
 </details>
