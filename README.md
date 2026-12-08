@@ -103,6 +103,22 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Non-blocking I/O multiplexing and file descriptor tracking (fcntl, poll)
 - CGI process architecture and lifecycle management (pipe, fork, dup2, execve, waitpid)
 - Heap vs Stack Object Lifetime
+- Container process model: PID 1, foreground processes
+</details>
+<details>
+  <summary>🐳 DevOps & Containerization</summary>
+
+- Docker images and Dockerfiles built from a minimal base (Debian/Alpine) instead of pre-built service images
+- Multi-container orchestration with Docker Compose (build contexts, service dependencies, restart policies)
+- Containers vs Virtual Machines: isolation and resource trade-offs
+- User-defined bridge networks, name-based service discovery, minimal port exposure
+- Persistent storage: named volumes vs bind mounts
+- Secrets and configuration management (.env, Docker secrets, no credentials baked into images)
+- Container lifecycle and PID 1: foreground daemons, `exec` entrypoints, signal propagation (no `sleep infinity` / `tail -f` hacks)
+- Idempotent entrypoint scripts: first-run DB/WordPress initialization, waiting for dependencies
+- Build and lifecycle automation with Makefile (build / up / down / clean)
+- LEMP-style architecture: NGINX reverse proxy → FastCGI → PHP-FPM → MariaDB
+- Automated WordPress provisioning with WP-CLI
 </details>
 <details>
   <summary>🌍 Networking</summary>
@@ -117,6 +133,9 @@ I do care about things that have a practical purpose and a positive impact, and 
 - reserved and special IP ranges
 - DMZ, NAT, redundancy concepts, LAN/WAN architecture patterns, Access/Distribution/Core layers, Spine-Leaf topologies
 - Fiber vs Ethernet cables, and the beauty of PoE
+- TLS 1.2/1.3, self-signed certificates (OpenSSL)
+- Reverse proxy and FastCGI request flow
+- Docker networking: container DNS, port publishing, local domain mapping (/etc/hosts)
 </details>
 <details>
   <summary>🧵 Concurrent Programming</summary>
