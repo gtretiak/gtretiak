@@ -31,7 +31,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 </div>
 <div align="left">
 
-## 🔮 AI usage<br>(system design, edge-case brainstorming, boilerplate generation, unit test scaffolding):</sub><br>
+## 🔮 AI usage<br>(system design, edge-case brainstorming, boilerplate generation, unit test scaffolding):<br>
 ![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 </div>
@@ -193,7 +193,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 - ESLint/Prettier setup for React + TypeScript projects
 </details>
 
-## 📂 My repositories<br>*+ practical use cases for real-world business needs* (click on each to expand) 👇
+## 📂 My repositories<br>*+ practical use cases for real-world business needs*<br>(click on each to expand) 👇
 
 <details>
   <summary>docker-compose.yml-based</summary>
@@ -261,7 +261,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 - [Shell00](https://github.com/gtretiak/Shell_00): Introduction to core Unix/Linux shell commands for navigation, file manipulation, permission handling, and Git basics
 </details>
 
-## 💬 [Daily Dev Logs on Notion](https://www.notion.so/Daily-brief-logs-1fa5a7844fe580d4ae6bc029426f0b0b?pvs=4) 👈 *Follow my daily achievements, challenges, and insights while coding.*
+## 💬 [Daily Dev Logs on Notion](https://www.notion.so/Daily-brief-logs-1fa5a7844fe580d4ae6bc029426f0b0b?pvs=4)<br>*Follow my daily achievements, challenges, and insights while coding*☝️
 
 ## 📗 My bootcamps and hackathons
 
