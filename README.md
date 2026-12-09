@@ -31,7 +31,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 </div>
 <div align="left">
 
-## 🔮 AI usage:<br>System design, edge-case brainstorming, boilerplate generation, unit test scaffolding</sub><br>
+## 🔮 AI usage<br>(system design, edge-case brainstorming, boilerplate generation, unit test scaffolding):</sub><br>
 ![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 </div>
@@ -55,7 +55,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 </div>
 
 
-## ✅ Concepts I've learned (click on each to expand):
+## ✅ Concepts I've learned<br>(click on each to expand):
 <details>
   <summary>📦 Basics</summary>
   
@@ -193,7 +193,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 - ESLint/Prettier setup for React + TypeScript projects
 </details>
 
-## 📂 My repositories *+ practical use cases for real-world business needs* (click on each to expand) 👇
+## 📂 My repositories<br>*+ practical use cases for real-world business needs* (click on each to expand) 👇
 
 <details>
   <summary>docker-compose.yml-based</summary>
