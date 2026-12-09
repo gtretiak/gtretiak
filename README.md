@@ -3,7 +3,7 @@
 I tend to ask "how" and "why" until I understand something deeply instead of just blindly using "black boxes". My background in law and business shaped the way I approach code - I think about the logic, the risks, the users, and the people who pay for all of that, asking the questions: Does this solve an actual problem? Does it create value? Does it make someone’s life or work better?
 I do care about things that have a practical purpose and a positive impact, and I’d like to build something meaningful.
 
-<div align="center">
+<div align="left">
 
 ### 🐚 Environment:
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
@@ -14,7 +14,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 </div>
-<div align="center">
+<div align="left">
 
 ### 🛠️ Tools:
 [![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)](https://www.vim-adventures.com/)
