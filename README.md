@@ -270,8 +270,8 @@ I do care about things that have a practical purpose and a positive impact, and 
 ![Portuguese](https://img.shields.io/badge/Português-046A38?style=for-the-badge&logoColor=white)
 ### How to reach me out 📫 📲 
 
-#### 📄 Curriculum Vitae, pick the role that fits your needs:
 <div align="center">
+#### 📄 Curriculum Vitae, pick the role that fits your needs:
 [![DevOps CV](https://img.shields.io/badge/DevOps_Infrastructure-2E7D32?style=for-the-badge&logo=linux&logoColor=white)](https://canva.link/qmeosssq8d3sijp)
 [![Backend CV](https://img.shields.io/badge/Backend_Developer-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://canva.link/uhwjquc4wzht6iv)
 [![IT Systems & Network CV](https://img.shields.io/badge/IT_%26_Network_Technician-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://canva.link/5q9oc4jx1o2eibp)
