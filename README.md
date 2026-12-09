@@ -31,8 +31,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 </div>
 <div align="left">
 
-## 🔮 AI usage:
-<sub>System design, edge-case brainstorming, boilerplate generation, unit test scaffolding</sub><br>
+## 🔮 AI usage:<br>System design, edge-case brainstorming, boilerplate generation, unit test scaffolding</sub><br>
 ![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 </div>
@@ -43,24 +42,20 @@ I do care about things that have a practical purpose and a positive impact, and 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
 </div>
 <div align="left">
 
 ### Basic Knowledge:
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
-![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=3776AB)
-
+![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=3776AB)<br>
 ![HTML5](https://img.shields.io/badge/html5-0D1117.svg?style=for-the-badge&logo=html5&logoColor=F5942C)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
 </div>
 
 
 ## ✅ Concepts I've learned (click on each to expand):
-<table>
-<tr>
-<td valign="top">
 <details>
   <summary>📦 Basics</summary>
   
@@ -78,8 +73,6 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Namespaces and Symbol Resolution
 - Static Storage Duration and Linkage
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>🧩 Algorithms & Problem Solving</summary>
   
@@ -94,8 +87,6 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Tree traversal and evaluation (post-order)
 - JSON serialization and deserialization
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>👨‍👦 Object-Oriented Programming</summary>
   
@@ -111,8 +102,6 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Standard Template Library (STL): Vectors, Stacks, Queues
 - Exception Handling in C++, Exception Safety and RAII
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>⚙️ System</summary>
   
@@ -130,8 +119,6 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Heap vs Stack Object Lifetime
 - Container process model: PID 1, foreground processes
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>🐳 DevOps & Containerization</summary>
 
@@ -147,8 +134,6 @@ I do care about things that have a practical purpose and a positive impact, and 
 - LEMP-style architecture: NGINX reverse proxy → FastCGI → PHP-FPM → MariaDB
 - Automated WordPress provisioning with WP-CLI
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>🌍 Networking</summary>
 
@@ -166,8 +151,6 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Reverse proxy and FastCGI request flow
 - Docker networking: container DNS, port publishing, local domain mapping (/etc/hosts)
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>🧵 Concurrent Programming</summary>
 
@@ -179,8 +162,6 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Timing-sensitive concurrent applications
 - Resource sharing and contention handling
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>🖥️ Graphics</summary>
   
@@ -189,16 +170,12 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Low-level terminal control for command history and cursor navigation (readline-like behavior)
 - Console-based user interface design
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>🤖 Machine Learning & Predictive Analytics</summary>
   
 - Data preprocessing
 - Evaluation metrics: AUC, LIFT, RESPONSE
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>⚛️ Frontend Development & React</summary>
   
@@ -215,44 +192,31 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Vite tooling and modern bundler configuration
 - ESLint/Prettier setup for React + TypeScript projects
 </details>
-</td>
-</tr>
-</table>
 
 ## 📂 My repositories *+ practical use cases for real-world business needs* (click on each to expand) 👇
-<table>
-<tr>
-<td valign="top">
+
 <details>
   <summary>docker-compose.yml-based</summary>
 
 - [Docker_Inception](https://github.com/gtretiak/Docker_Inception.git): Dockerized WordPress infrastructure (NGINX + PHP-FPM + MariaDB).
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>.tsx-based</summary>
 
 - [React_Task_board](https://github.com/gtretiak/React_taskBoard): React/TypeScript task board SPA with authentication and task CRUD, built during the DSR JS Bootcamp.
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>.py-based</summary>
 
 - [Py_contest](https://github.com/gtretiak/Py_contest): tool predicting the correctness of future answers based on already given ones.
 
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>.java-based</summary>
 
 - [Java_Caesar_Cipher](https://github.com/gtretiak/Java_Caesar_Cipher_-_Arithmetic_Expression_Evaluator): A console app for text encryption/decryption.
 - [Java_Expression_Evaluator](https://github.com/gtretiak/Java_Caesar_Cipher_-_Arithmetic_Expression_Evaluator): A console app for mathematical expression evaluation.
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>.cpp-based</summary>
 
@@ -262,8 +226,6 @@ I do care about things that have a practical purpose and a positive impact, and 
 - [Cpp_hackerrank_contest](https://github.com/gtretiak/Cpp_hackerrank_contest): Set of programs solving various real-world problems
 
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>.c-based</summary>
 
@@ -287,24 +249,17 @@ I do care about things that have a practical purpose and a positive impact, and 
 - [C_Intro](https://github.com/gtretiak/C_Introduction): Very first approaches to C
   
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>Linux command-line-based</summary>
 
 - [Bandit](https://github.com/gtretiak/Overthewire_wargames/tree/main): Bandit - Linux basics, command line, and fundamental security concepts
 </details>
-</td>
-<td valign="top">
 <details>
   <summary>.sh-based</summary>
 
 - [Shell01](https://github.com/gtretiak/Shell_01): Advanced command-line exercises in data extraction, file searching, directory counting, and special character handling
 - [Shell00](https://github.com/gtretiak/Shell_00): Introduction to core Unix/Linux shell commands for navigation, file manipulation, permission handling, and Git basics
 </details>
-</td>
-</tr>
-</table>
 
 ## 💬 [Daily Dev Logs on Notion](https://www.notion.so/Daily-brief-logs-1fa5a7844fe580d4ae6bc029426f0b0b?pvs=4) 👈 *Follow my daily achievements, challenges, and insights while coding.*
 
