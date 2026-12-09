@@ -16,14 +16,13 @@ I do care about things that have a practical purpose and a positive impact, and 
 </div>
 <div align="left">
 
-### 🛠️ Tools:
+## 🛠️ Tools:
 [![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)](https://www.vim-adventures.com/)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Bash Scripting](https://img.shields.io/badge/Bash%20Scripting-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Makefile](https://img.shields.io/badge/Makefile-003366?style=for-the-badge&logo=cmake&logoColor=white)
 ![GDB](https://img.shields.io/badge/GDB-FF6F00?style=for-the-badge&logo=gnu&logoColor=white)
-![Valgrind](https://img.shields.io/badge/Valgrind-0077CC?style=for-the-badge&logo=valgrind&logoColor=white)
-
+![Valgrind](https://img.shields.io/badge/Valgrind-0077CC?style=for-the-badge&logo=valgrind&logoColor=white)<br>
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
@@ -32,14 +31,15 @@ I do care about things that have a practical purpose and a positive impact, and 
 </div>
 <div align="left">
 
-### 🔮 AI usage (system design, edge-case brainstorming, boilerplate generation, unit test scaffolding):
+## 🔮 AI usage:
+<sub>System design, edge-case brainstorming, boilerplate generation, unit test scaffolding</sub><br>
 ![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 </div>
 <div align="left">
 
-### 🗣️💻 Languages:
-#### Main Stack:
+## 🗣️💻 Languages:
+### Main Stack:
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
@@ -47,7 +47,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 </div>
 <div align="left">
 
-#### Basic Knowledge:
+### Basic Knowledge:
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=3776AB)
 
@@ -57,7 +57,10 @@ I do care about things that have a practical purpose and a positive impact, and 
 </div>
 
 
-### ✅ Concepts I've learned (click on each to expand):
+## ✅ Concepts I've learned (click on each to expand):
+<table>
+<tr>
+<td valign="top">
 <details>
   <summary>📦 Basics</summary>
   
@@ -75,6 +78,8 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Namespaces and Symbol Resolution
 - Static Storage Duration and Linkage
 </details>
+</td>
+<td valign="top">
 <details>
   <summary>🧩 Algorithms & Problem Solving</summary>
   
@@ -89,6 +94,8 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Tree traversal and evaluation (post-order)
 - JSON serialization and deserialization
 </details>
+</td>
+<td valign="top">
 <details>
   <summary>👨‍👦 Object-Oriented Programming</summary>
   
@@ -104,6 +111,8 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Standard Template Library (STL): Vectors, Stacks, Queues
 - Exception Handling in C++, Exception Safety and RAII
 </details>
+</td>
+<td valign="top">
 <details>
   <summary>⚙️ System</summary>
   
@@ -121,6 +130,8 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Heap vs Stack Object Lifetime
 - Container process model: PID 1, foreground processes
 </details>
+</td>
+<td valign="top">
 <details>
   <summary>🐳 DevOps & Containerization</summary>
 
@@ -136,6 +147,8 @@ I do care about things that have a practical purpose and a positive impact, and 
 - LEMP-style architecture: NGINX reverse proxy → FastCGI → PHP-FPM → MariaDB
 - Automated WordPress provisioning with WP-CLI
 </details>
+</td>
+<td valign="top">
 <details>
   <summary>🌍 Networking</summary>
 
@@ -153,6 +166,8 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Reverse proxy and FastCGI request flow
 - Docker networking: container DNS, port publishing, local domain mapping (/etc/hosts)
 </details>
+</td>
+<td valign="top">
 <details>
   <summary>🧵 Concurrent Programming</summary>
 
@@ -164,6 +179,8 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Timing-sensitive concurrent applications
 - Resource sharing and contention handling
 </details>
+</td>
+<td valign="top">
 <details>
   <summary>🖥️ Graphics</summary>
   
@@ -172,12 +189,16 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Low-level terminal control for command history and cursor navigation (readline-like behavior)
 - Console-based user interface design
 </details>
+</td>
+<td valign="top">
 <details>
   <summary>🤖 Machine Learning & Predictive Analytics</summary>
   
 - Data preprocessing
 - Evaluation metrics: AUC, LIFT, RESPONSE
 </details>
+</td>
+<td valign="top">
 <details>
   <summary>⚛️ Frontend Development & React</summary>
   
@@ -194,35 +215,44 @@ I do care about things that have a practical purpose and a positive impact, and 
 - Vite tooling and modern bundler configuration
 - ESLint/Prettier setup for React + TypeScript projects
 </details>
+</td>
+</tr>
+</table>
 
-### 📂 My repositories *+ practical use cases for real-world business needs* (click on each to expand) 👇
-
+## 📂 My repositories *+ practical use cases for real-world business needs* (click on each to expand) 👇
+<table>
+<tr>
+<td valign="top">
 <details>
   <summary>docker-compose.yml-based</summary>
 
 - [Docker_Inception](https://github.com/gtretiak/Docker_Inception.git): Dockerized WordPress infrastructure (NGINX + PHP-FPM + MariaDB).
 </details>
-
+</td>
+<td valign="top">
 <details>
   <summary>.tsx-based</summary>
 
 - [React_Task_board](https://github.com/gtretiak/React_taskBoard): React/TypeScript task board SPA with authentication and task CRUD, built during the DSR JS Bootcamp.
 </details>
-
+</td>
+<td valign="top">
 <details>
   <summary>.py-based</summary>
 
 - [Py_contest](https://github.com/gtretiak/Py_contest): tool predicting the correctness of future answers based on already given ones.
 
 </details>
-
+</td>
+<td valign="top">
 <details>
   <summary>.java-based</summary>
 
 - [Java_Caesar_Cipher](https://github.com/gtretiak/Java_Caesar_Cipher_-_Arithmetic_Expression_Evaluator): A console app for text encryption/decryption.
 - [Java_Expression_Evaluator](https://github.com/gtretiak/Java_Caesar_Cipher_-_Arithmetic_Expression_Evaluator): A console app for mathematical expression evaluation.
 </details>
-
+</td>
+<td valign="top">
 <details>
   <summary>.cpp-based</summary>
 
@@ -232,7 +262,8 @@ I do care about things that have a practical purpose and a positive impact, and 
 - [Cpp_hackerrank_contest](https://github.com/gtretiak/Cpp_hackerrank_contest): Set of programs solving various real-world problems
 
 </details>
-
+</td>
+<td valign="top">
 <details>
   <summary>.c-based</summary>
 
@@ -256,34 +287,42 @@ I do care about things that have a practical purpose and a positive impact, and 
 - [C_Intro](https://github.com/gtretiak/C_Introduction): Very first approaches to C
   
 </details>
-
+</td>
+<td valign="top">
 <details>
   <summary>Linux command-line-based</summary>
 
 - [Bandit](https://github.com/gtretiak/Overthewire_wargames/tree/main): Bandit - Linux basics, command line, and fundamental security concepts
 </details>
-
+</td>
+<td valign="top">
 <details>
   <summary>.sh-based</summary>
 
 - [Shell01](https://github.com/gtretiak/Shell_01): Advanced command-line exercises in data extraction, file searching, directory counting, and special character handling
 - [Shell00](https://github.com/gtretiak/Shell_00): Introduction to core Unix/Linux shell commands for navigation, file manipulation, permission handling, and Git basics
 </details>
+</td>
+</tr>
+</table>
 
-### 💬 [Daily Dev Logs on Notion](https://www.notion.so/Daily-brief-logs-1fa5a7844fe580d4ae6bc029426f0b0b?pvs=4) 👈 *Follow my daily achievements, challenges, and insights while coding.*
+## 💬 [Daily Dev Logs on Notion](https://www.notion.so/Daily-brief-logs-1fa5a7844fe580d4ae6bc029426f0b0b?pvs=4) 👈 *Follow my daily achievements, challenges, and insights while coding.*
 
-### 📗 My bootcamps and hackathons:
-- [DSR JS Bootcamp - Sep 2026](https://certificates.dsr-corporation.com/courseCertificates/6aa00c97e5c84a0379f89e62) - Built with React and TypeScript a task board SPA integrated with provided Task Board Backend API.
-- [Fidelidade Hackathon - May 2025](#) - Introduced to predictive analytics for cross-sell, learning data preprocessing, and ML evaluation metrics (AUC, LIFT, RESPONSE).
-- [True Tech Hackathon - Apr 2025](https://truetecharena.ru/contests/true-tech-hack2025) - Explored LLM prompting techniques through JSON schema generation project, gaining experience with AI-assistant integration.
-- [ICP AI Agents Hackathon - Mar 2025](https://taikai.network/en/icp-eu-alliance/hackathons/ICP-ai-agents-hackathon/overview) - Gained exposure to Web3 and ICP via Recorss.ai, learning decentralized app principles and domain management concepts.
+## 📗 My bootcamps and hackathons
 
-### 🧩 Coding Platforms profiles: 
+| Event | What I did and learned |
+|---|---|
+| [DSR JS Bootcamp](https://certificates.dsr-corporation.com/courseCertificates/6aa00c97e5c84a0379f89e62)<br><sub>Sep 2026</sub> | Built with React and TypeScript a task board SPA integrated with the provided Task Board Backend API. |
+| Fidelidade Hackathon<br><sub>May 2025</sub> | Introduced to predictive analytics for cross-sell, learning data preprocessing and ML evaluation metrics (AUC, LIFT, RESPONSE). |
+| [True Tech Hackathon](https://truetecharena.ru/contests/true-tech-hack2025)<br><sub>Apr 2025</sub> | Explored LLM prompting techniques through a JSON schema generation project, gaining experience with AI-assistant integration. |
+| [ICP AI Agents Hackathon](https://taikai.network/en/icp-eu-alliance/hackathons/ICP-ai-agents-hackathon/overview)<br><sub>Mar 2025</sub> | Gained exposure to Web3 and ICP via Recorss.ai, learning decentralized app principles and domain management concepts. |
+
+## 🧩 Coding Platforms profiles: 
 💡[Leetcode](https://leetcode.com/u/gtretiak/)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;👨‍💻[Hackerrank](https://www.hackerrank.com/profile/george22021988)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⚔️[Codeforces](https://codeforces.com/profile/gtretiak)
 
 <div align="left">
 
-### Languages I speak:
+## Languages I speak:
 ![English](https://img.shields.io/badge/English-0052A5?style=for-the-badge&logoColor=white)
 ![Russian](https://img.shields.io/badge/Русский-D30027?style=for-the-badge&logoColor=white)
 ![Portuguese](https://img.shields.io/badge/Português-046A38?style=for-the-badge&logoColor=white)
@@ -292,7 +331,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 
 <div align="left">
 
-### 📄 Curriculum Vitae, pick the role that fits your needs:
+## 📄 Curriculum Vitae, pick the role that fits your needs:
 
 [![DevOps CV](https://img.shields.io/badge/DevOps_Infrastructure-2E7D32?style=for-the-badge&logo=linux&logoColor=white)](https://canva.link/qmeosssq8d3sijp)
 [![Backend CV](https://img.shields.io/badge/Backend_Developer-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://canva.link/uhwjquc4wzht6iv)
@@ -303,7 +342,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 </div>
 <div align="left">
 
-### How to reach me out 📫 📲 
+## How to reach me out 📫 📲 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/georgii-tretiakov)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send/?phone=351921754132)
