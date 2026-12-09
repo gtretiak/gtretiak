@@ -268,7 +268,6 @@ I do care about things that have a practical purpose and a positive impact, and 
 ![English](https://img.shields.io/badge/English-0052A5?style=for-the-badge&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
 ![Russian](https://img.shields.io/badge/Русский-D30027?style=for-the-badge&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
 ![Portuguese](https://img.shields.io/badge/Português-046A38?style=for-the-badge&logoColor=white)
-### How to reach me out 📫 📲 
 
 <div align="center">
 
@@ -281,8 +280,13 @@ I do care about things that have a practical purpose and a positive impact, and 
 [![Data Analyst CV](https://img.shields.io/badge/Data_Analyst-F9AB00?style=for-the-badge&logo=googlesheets&logoColor=white)](https://canva.link/28x3ie23dm7o3dw)
 
 </div>
+<div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/georgii-tretiakov)&nbsp;&nbsp;&nbsp;&nbsp;
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send/?phone=351921754132)&nbsp;&nbsp;&nbsp;&nbsp;
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/jan_buran_?igshid=ZDc4ODBmNjlmNQ==)&nbsp;&nbsp;&nbsp;&nbsp;
+### How to reach me out 📫 📲 
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/georgii-tretiakov)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send/?phone=351921754132)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/jan_buran_?igshid=ZDc4ODBmNjlmNQ==)
 [![george.developer.work@gmail.com](https://img.shields.io/badge/george.developer.work@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:george.developer.work@gmail.com)
+
+</div>
