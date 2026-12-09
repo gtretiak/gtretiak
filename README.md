@@ -33,7 +33,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 
 ## 🔮 AI usage:<br>
 ![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)<br>
 Using for system design, edge-case brainstorming, boilerplate generation, unit test scaffolding.
 </div>
 <div align="left">
