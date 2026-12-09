@@ -31,9 +31,10 @@ I do care about things that have a practical purpose and a positive impact, and 
 </div>
 <div align="left">
 
-## 🔮 AI usage (system design, edge-case brainstorming, boilerplate generation, unit test scaffolding):<br>
+## 🔮 AI usage:<br>
 ![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+Using for system design, edge-case brainstorming, boilerplate generation, unit test scaffolding.
 </div>
 <div align="left">
 
@@ -293,6 +294,9 @@ I do care about things that have a practical purpose and a positive impact, and 
 [![Data Analyst CV](https://img.shields.io/badge/Data_Analyst-F9AB00?style=for-the-badge&logo=googlesheets&logoColor=white)](https://canva.link/28x3ie23dm7o3dw)
 
 </div>
+
+## 💬 [Daily Dev Logs on Notion](https://www.notion.so/Daily-brief-logs-1fa5a7844fe580d4ae6bc029426f0b0b?pvs=4)<br>*Follow ☝️ my daily achievements, challenges, and insights while coding*
+
 <div align="left">
 
 ## How to reach me out 📫 📲 
@@ -303,5 +307,3 @@ I do care about things that have a practical purpose and a positive impact, and 
 [![george.developer.work@gmail.com](https://img.shields.io/badge/george.developer.work@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:george.developer.work@gmail.com)
 
 </div>
-
-## 💬 [Daily Dev Logs on Notion](https://www.notion.so/Daily-brief-logs-1fa5a7844fe580d4ae6bc029426f0b0b?pvs=4)<br>*Follow ☝️ my daily achievements, challenges, and insights while coding*
