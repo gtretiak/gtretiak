@@ -5,7 +5,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 
 <div align="left">
 
-### 🐚 Environment:
+## 🐚 Environment:
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-121011?logo=gnu-bash&logoColor=white&style=for-the-badge)
@@ -270,7 +270,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 - [Shell00](https://github.com/gtretiak/Shell_00): Introduction to core Unix/Linux shell commands for navigation, file manipulation, permission handling, and Git basics
 </details>
 
-### 💬 [Daily Dev Logs on Notion](https://www.notion.so/Daily-brief-logs-1fa5a7844fe580d4ae6bc029426f0b0b?pvs=4). 👈 *Follow my daily achievements, challenges, and insights while coding.*
+### 💬 [Daily Dev Logs on Notion](https://www.notion.so/Daily-brief-logs-1fa5a7844fe580d4ae6bc029426f0b0b?pvs=4) 👈 *Follow my daily achievements, challenges, and insights while coding.*
 
 ### 📗 My bootcamps and hackathons:
 - [DSR JS Bootcamp - Sep 2026](https://certificates.dsr-corporation.com/courseCertificates/6aa00c97e5c84a0379f89e62) - Built with React and TypeScript a task board SPA integrated with provided Task Board Backend API.
