@@ -23,18 +23,20 @@ I do care about things that have a practical purpose and a positive impact, and 
 ![Makefile](https://img.shields.io/badge/Makefile-003366?style=for-the-badge&logo=cmake&logoColor=white)
 ![GDB](https://img.shields.io/badge/GDB-FF6F00?style=for-the-badge&logo=gnu&logoColor=white)
 ![Valgrind](https://img.shields.io/badge/Valgrind-0077CC?style=for-the-badge&logo=valgrind&logoColor=white)
+&nbsp;&nbsp;&nbsp;&nbsp;
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![NGINX](https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 </div>
-<div align="center">
+<div align="left">
 
 ### 🔮 AI usage (system design, edge-case brainstorming, boilerplate generation, unit test scaffolding):
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
 ![Claude](https://img.shields.io/badge/claude-%23D97757.svg?style=for-the-badge&logo=claude&logoColor=white)
 </div>
+<div align="left">
 
 ### 🗣️💻 Languages:
 #### Main Stack:
@@ -42,6 +44,8 @@ I do care about things that have a practical purpose and a positive impact, and 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)&nbsp;&nbsp;&nbsp;&nbsp;
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=for-the-badge)
+</div>
+<div align="left">
 
 #### Basic Knowledge:
 ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
@@ -50,6 +54,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 ![HTML5](https://img.shields.io/badge/html5-0D1117.svg?style=for-the-badge&logo=html5&logoColor=F5942C)&nbsp;&nbsp;&nbsp;&nbsp;
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge)
+</div>
 
 
 ### ✅ Concepts I've learned (click on each to expand):
@@ -276,7 +281,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 ### 🧩 Coding Platforms profiles: 
 💡[Leetcode](https://leetcode.com/u/gtretiak/)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;👨‍💻[Hackerrank](https://www.hackerrank.com/profile/george22021988)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;⚔️[Codeforces](https://codeforces.com/profile/gtretiak)
 
-<div align="center">
+<div align="left">
 
 ### Languages I speak:
 ![English](https://img.shields.io/badge/English-0052A5?style=for-the-badge&logoColor=white)
@@ -285,7 +290,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 
 </div>
 
-<div align="center">
+<div align="left">
 
 ### 📄 Curriculum Vitae, pick the role that fits your needs:
 
@@ -296,7 +301,7 @@ I do care about things that have a practical purpose and a positive impact, and 
 [![Data Analyst CV](https://img.shields.io/badge/Data_Analyst-F9AB00?style=for-the-badge&logo=googlesheets&logoColor=white)](https://canva.link/28x3ie23dm7o3dw)
 
 </div>
-<div align="center">
+<div align="left">
 
 ### How to reach me out 📫 📲 
 
