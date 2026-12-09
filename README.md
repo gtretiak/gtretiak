@@ -269,24 +269,15 @@ I do care about things that have a practical purpose and a positive impact, and 
 ![Russian](https://img.shields.io/badge/Русский-D30027?style=for-the-badge&logoColor=white)&nbsp;&nbsp;&nbsp;&nbsp;
 ![Portuguese](https://img.shields.io/badge/Português-046A38?style=for-the-badge&logoColor=white)
 ### How to reach me out 📫 📲 
+
+#### 📄 Curriculum Vitae, pick the role that fits your needs:
 <div align="center">
-
-### 📄 Curriculum Vitae, pick the role that fits your needs:
-
 [![DevOps CV](https://img.shields.io/badge/DevOps_Infrastructure-2E7D32?style=for-the-badge&logo=linux&logoColor=white)](https://canva.link/qmeosssq8d3sijp)
 [![Backend CV](https://img.shields.io/badge/Backend_Developer-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://canva.link/uhwjquc4wzht6iv)
 [![IT Systems & Network CV](https://img.shields.io/badge/IT_%26_Network_Technician-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)](https://canva.link/5q9oc4jx1o2eibp)
 [![Frontend CV](https://img.shields.io/badge/Frontend_Developer-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://canva.link/g00ccia4u4sfei7)
 [![Data Analyst CV](https://img.shields.io/badge/Data_Analyst-F9AB00?style=for-the-badge&logo=googlesheets&logoColor=white)](https://canva.link/28x3ie23dm7o3dw)
-
 </div>
-
-[![Curriculum Vitae](https://img.shields.io/badge/Curriculum-4285F4?style=for-the-badge&amp;logo=read-the-docs&amp;logoColor=white)](https://drive.google.com/file/d/1Re7B_j0OrMulUg7Z95ToWg6OUY2IkFOa/view?usp=sharing)&nbsp;&nbsp;&nbsp;&nbsp;
-https://canva.link/qmeosssq8d3sijp 
-https://canva.link/uhwjquc4wzht6iv
-https://canva.link/5q9oc4jx1o2eibp
-https://canva.link/g00ccia4u4sfei7
-https://canva.link/28x3ie23dm7o3dw
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/georgii-tretiakov)&nbsp;&nbsp;&nbsp;&nbsp;
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://api.whatsapp.com/send/?phone=351921754132)&nbsp;&nbsp;&nbsp;&nbsp;
