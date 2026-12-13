@@ -115,10 +115,12 @@ Using for system design, edge-case brainstorming, boilerplate generation, unit t
 - Timeout implementation using alarm() signals
 - Signal management for network servers (SIGPIPE mitigation, SIGCHLD zombie prevention)
 - Process isolation and sandboxing techniques
-- Non-blocking I/O multiplexing and file descriptor tracking (fcntl, poll)
+- POSIX System Calls, Socket Programming, TCP Client-Server Architecture
+- Non-blocking I/O multiplexing and file descriptor tracking (fcntl, poll, select)
 - CGI process architecture and lifecycle management (pipe, fork, dup2, execve, waitpid)
 - Heap vs Stack Object Lifetime
 - Container process model: PID 1, foreground processes
+
 </details>
 <details>
   <summary>🐳 DevOps & Containerization</summary>
@@ -138,7 +140,8 @@ Using for system design, edge-case brainstorming, boilerplate generation, unit t
 <details>
   <summary>🌍 Networking</summary>
 
-- Socket lifecycle management (socket, bind, listen, accept, setsockopt)
+- Socket lifecycle management (socket, bind, listen, accept, send, recv, setsockopt)
+- Client-Server Communication
 - HTTP/1.1 protocol parsing (request line, multi-line headers, longest-prefix routing)
 - Stream-based data handling (partial reads/writes, buffer accumulation over iterations)
 - Chunked transfer encoding and request de-chunking pipelines
@@ -151,6 +154,7 @@ Using for system design, edge-case brainstorming, boilerplate generation, unit t
 - TLS 1.2/1.3, self-signed certificates (OpenSSL)
 - Reverse proxy and FastCGI request flow
 - Docker networking: container DNS, port publishing, local domain mapping (/etc/hosts)
+
 </details>
 <details>
   <summary>🧵 Concurrent Programming</summary>
@@ -230,6 +234,7 @@ Using for system design, edge-case brainstorming, boilerplate generation, unit t
 <details>
   <summary>.c-based</summary>
 
+- [C_Miniserver](https://github.com/gtretiak/C_Miniserver): Multi-client TCP chat server in C using POSIX sockets and I/O multiplexing with select().
 - [C_Life + BSQ](https://github.com/gtretiak/C_Life-BSQ): Conway's Game of Life with dual-buffer simulation and pen-command input parsing & largest obstacle-free square finder using 2D DP.
 - [C_Cub3D](https://github.com/gtretiak/C_Cub3D) **[🤝 Team project]:** 3D FPS maze renderer using raycasting techniques, inspired by Wolfenstein 3D.
 - [C_Shell_related_utils](https://github.com/gtretiak/C_Shell_related_utils): Unix-like microshells (sandboxed testing, expression parser/evaluator, and json interpreter + pipes, signals) 
