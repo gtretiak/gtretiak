@@ -235,7 +235,8 @@ Using for system design, edge-case brainstorming, boilerplate generation, unit t
   <summary>.c-based</summary>
 
 - [C_Miniserver](https://github.com/gtretiak/C_Miniserver): Multi-client TCP chat server in C using POSIX sockets and I/O multiplexing with select().
-- [C_Life + BSQ](https://github.com/gtretiak/C_Life-BSQ): Conway's Game of Life with dual-buffer simulation and pen-command input parsing & largest obstacle-free square finder using 2D DP.
+- [C_BSQ](https://github.com/gtretiak/C_Life-BSQ/tree/main/bsq): largest obstacle-free square finder using 2D DP.
+- [C_Life](https://github.com/gtretiak/C_Life-BSQ/tree/main/life): Conway's Game of Life with dual-buffer simulation and pen-command input parsing.
 - [C_Cub3D](https://github.com/gtretiak/C_Cub3D) **[🤝 Team project]:** 3D FPS maze renderer using raycasting techniques, inspired by Wolfenstein 3D.
 - [C_Shell_related_utils](https://github.com/gtretiak/C_Shell_related_utils): Unix-like microshells (sandboxed testing, expression parser/evaluator, and json interpreter + pipes, signals) 
 - [C_Philosophers](https://github.com/gtretiak/C_Philosophers): Simulating the [Dining Philosophers Problem](https://en.wikipedia.org/wiki/Dining_philosophers_problem) using threads and mutexes to prevent deadlock and starvation.
